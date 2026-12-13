@@ -1,0 +1,6 @@
+/build/
+/build-*/
+/simulation.log
+/tcp_simulation.log
+/udp_simulation.log
+__pycache__/

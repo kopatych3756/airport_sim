@@ -1,0 +1,9 @@
+Received 13953 consecutive model events.
+SUMMARY unfinished=GA144 state=WAITING fuel=90
+SUMMARY unfinished=GA145 state=WAITING fuel=90
+SUMMARY unfinished=GA146 state=WAITING fuel=90
+SUMMARY unfinished=GA147 state=WAITING fuel=90
+SUMMARY unfinished=GA148 state=WAITING fuel=90
+SUMMARY unfinished=GA149 state=WAITING fuel=90
+SUMMARY unfinished=GA150 state=WAITING fuel=90
+BYE SHIFT_ENDED

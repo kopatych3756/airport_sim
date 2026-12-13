@@ -1,0 +1,6 @@
+WELCOME AIRCRAFT D001
+AIRCRAFT D001 operation=DEPARTURE type=HEAVY required=2000 scheduled=0 duration=2 priority=1 emergency=0 state=PENDING fuel=0 burn=0 runway=- connected=1 requested=0 enabled=1
+ACK REQUEST ACCEPTED
+EVENT 4 [T=0000] [REQUEST  ] D001 requests TAKEOFF type=HEAVY required=2000 priority=1 fuel=0 burn=0 scheduled=0
+EVENT 5 [T=0000] [QUEUE    ] D001 entered waiting queue
+BYE USER_INTERRUPT

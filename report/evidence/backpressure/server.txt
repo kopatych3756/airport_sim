@@ -1,0 +1,3 @@
+READY bind=127.0.0.1 port=52890 aircraft=150 runways=1 startup_ms=30000
+UDP_STATS sent=28855 resent=87 confirmed=28831 expired=0 dropped=1
+SERVER_END reason=SHIFT_ENDED tick=90

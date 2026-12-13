@@ -1,0 +1,12 @@
+WELCOME RUNWAY R-SHORT
+RUNWAY R-SHORT length=2200 safety=1 closed=0 active=- finish=-1 next_free=0 completed=0 connected=1 ready=0 enabled=1
+ACK READY
+EVENT 13 [T=0000] [ASSIGN   ] ATC assigned A001 to R-SHORT
+EVENT 15 [T=0000] [START    ] A001 started LANDING on R-SHORT; finish at T=3
+EVENT 22 [T=0003] [FINISH   ] A001 completed LANDING on R-SHORT
+EVENT 23 [T=0003] [RELEASE  ] R-SHORT released; next start not before T=4
+EVENT 27 [T=0004] [ASSIGN   ] ATC assigned D002 to R-SHORT
+EVENT 28 [T=0004] [START    ] D002 started TAKEOFF on R-SHORT; finish at T=6
+EVENT 32 [T=0006] [FINISH   ] D002 completed TAKEOFF on R-SHORT
+EVENT 33 [T=0006] [RELEASE  ] R-SHORT released; next start not before T=7
+BYE ALL_REQUESTS_COMPLETED

@@ -1,0 +1,12 @@
+READY bind=127.0.0.1 port=45407 aircraft=1 runways=1 startup_ms=30000
+CONNECTED role=WATCH name=one
+CONNECTED role=WATCH name=two
+CONNECTED role=WATCH name=three
+CONNECTED role=RUNWAY name=R1
+[T=0000] [NETWORK  ] runway=R1 ready=1
+CONNECTED role=AIRCRAFT name=D001
+[T=0000] [NETWORK  ] aircraft=D001 request=accepted
+[T=0000] [SHIFT    ] simulation started; seed=31
+[T=0000] [STOP     ] simulation interrupted by user or termination signal
+UDP_STATS sent=85 resent=0 confirmed=85 expired=0 dropped=0
+SERVER_END reason=USER_INTERRUPT tick=0
