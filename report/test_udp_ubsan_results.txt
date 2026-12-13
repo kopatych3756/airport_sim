@@ -1,0 +1,18 @@
+PASS nominal traffic, local role views, complete observer and audit
+PASS emergency priority
+PASS incompatible runway, diversion and unfinished requests
+PASS closure preserves active operation
+PASS runway safety interval and exclusive operations
+PASS zero fuel
+PASS multiple dynamic observers and OFF/ON of all roles
+PASS UDP loss, duplicates, reordering and BYE acknowledgment
+PASS abrupt runway exit, lease expiry and reconnection
+PASS SIGINT and SIGTERM with every client attached
+PASS IPv4/IPv6 wildcard bind, duplicate identities, token and invalid datagrams
+PASS distinct IPv4 source and destination addresses
+PASS abrupt server exit and client timeout
+PASS automatic start and interrupt before start
+PASS 300-aircraft snapshot, ordered window and final summary
+PASS zero-delay burst, complete fast observer and bounded slow observer
+PASS seed replay and model equivalence
+17 UDP checks passed

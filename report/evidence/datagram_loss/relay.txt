@@ -1,0 +1,7 @@
+lost HELLO
+duplicated HELLO
+lost DATA 1
+reordered DATA 2/3
+duplicated DATA 3
+lost BYE
+lost BYE ACK
